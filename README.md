@@ -2,7 +2,7 @@
 
 Group assignment for **Web Programming** · Information Systems Engineering Program · **Universidad Central del Ecuador** · Seventh semester · Professor: Eng. Juan Pablo Guevara MSc.
 
-**Public URL:** pending (Vercel)
+**Public URL:** <https://deber-grupo7-astro.vercel.app>
 
 ## Members
 
