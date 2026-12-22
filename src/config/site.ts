@@ -3,17 +3,18 @@ export interface NavItem {
   href: `#${string}`;
 }
 
-// Single source of truth for the project identity. Every value marked PENDING
-// must be replaced before the delivery.
+// Single source of truth for the project identity.
 export const site = {
-  name: 'Project Name', // PENDING
-  title: 'Project Name | Group 7', // PENDING
-  description: 'One-sentence description of the project, 120 to 160 characters.', // PENDING
+  name: 'UCE Trade',
+  title: 'UCE Trade | The marketplace for UCE student ventures',
+  description:
+    'UCE Trade is the community marketplace of the Universidad Central del Ecuador, where student entrepreneurs publish their ventures and services.',
   lang: 'en',
   locale: 'en_US',
-  ogImage: '/og-image.png', // PENDING: replace public/og-image.png (1200x630)
-  ogImageAlt: 'Project preview', // PENDING
+  ogImage: '/og-image.png',
+  ogImageAlt: 'UCE Trade, the marketplace for UCE student ventures',
   repoUrl: 'https://github.com/NeyAlejandro-Proyectos/deber-grupo7-astro',
+  projectRepoUrl: 'https://github.com/NeyAlejandro-Proyectos/uce-trade_Org',
 } as const;
 
 // Each href matches the id of a section in src/pages/index.astro.

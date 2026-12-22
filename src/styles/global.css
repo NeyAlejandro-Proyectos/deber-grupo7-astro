@@ -1,10 +1,13 @@
 @import 'tailwindcss';
+@import '@fontsource-variable/nunito';
 
 /* Design tokens. Use them as Tailwind classes: bg-brand, text-muted, border-line... */
 @theme {
-  --color-brand: #1f3a57;
-  --color-brand-strong: #142a41;
-  --color-accent: #0f766e;
+  --color-brand: #0d2149;
+  --color-brand-strong: #081631;
+  /* Gold: backgrounds and details only. As text on white it fails contrast. */
+  --color-accent: #efb034;
+  --font-sans: 'Nunito Variable', Arial, sans-serif;
   --color-ink: #17212b;
   --color-muted: #52606d;
   --color-line: #d5dde5;
@@ -24,8 +27,9 @@
   }
 
   :focus-visible {
+    /* Two tones, so the focus ring shows on light and dark backgrounds. */
     outline: 3px solid var(--color-accent);
-    outline-offset: 3px;
+    box-shadow: 0 0 0 6px var(--color-brand);
   }
 
   @media (prefers-reduced-motion: reduce) {
