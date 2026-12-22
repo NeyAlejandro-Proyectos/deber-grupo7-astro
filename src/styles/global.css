@@ -1,0 +1,36 @@
+@import 'tailwindcss';
+
+/* Design tokens. Use them as Tailwind classes: bg-brand, text-muted, border-line... */
+@theme {
+  --color-brand: #1f3a57;
+  --color-brand-strong: #142a41;
+  --color-accent: #0f766e;
+  --color-ink: #17212b;
+  --color-muted: #52606d;
+  --color-line: #d5dde5;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f3f6f9;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    /* Keeps section headings clear of the sticky header. */
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    @apply bg-surface text-ink antialiased;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
