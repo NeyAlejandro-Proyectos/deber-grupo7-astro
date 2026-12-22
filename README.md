@@ -1,8 +1,12 @@
-# Landing Page with Astro · Group 7
+# UCE Trade Landing Page with Astro · Group 7
 
 Group assignment for **Web Programming** · Information Systems Engineering Program · **Universidad Central del Ecuador** · Seventh semester · Professor: Eng. Juan Pablo Guevara MSc.
 
 **Public URL:** <https://deber-grupo7-astro.vercel.app>
+
+## Description
+
+Landing page that presents [UCE Trade](https://github.com/NeyAlejandro-Proyectos/uce-trade_Org), the final project of the group: a marketplace where student entrepreneurs of the Universidad Central del Ecuador publish their ventures and services. This repository holds only the landing page.
 
 ## Members
 
@@ -73,6 +77,7 @@ src/
 ├── pages/                 index, 404 and robots.txt
 └── styles/global.css      Tailwind and design tokens
 docs/
+├── project-brief.md       Facts about UCE Trade for the page content
 ├── research/              Theory, sections 4.1 to 4.4
 └── evidence/              Lighthouse, responsive and deployment screenshots
 ```
