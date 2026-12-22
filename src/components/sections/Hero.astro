@@ -1,0 +1,16 @@
+---
+import Button from '@/components/ui/Button.astro';
+import { site } from '@/config/site';
+---
+
+{/* PENDING (Juan): main title, short description, visual element and call to action. */}
+<section class="bg-surface-alt py-20 md:py-28">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <h1 class="max-w-3xl text-4xl font-bold text-balance text-brand md:text-6xl">{site.name}</h1>
+    <p class="mt-6 max-w-prose text-lg text-muted">{site.description}</p>
+    <div class="mt-8 flex flex-wrap gap-4">
+      <Button href="#demo">See the demo</Button>
+      <Button href="#about" variant="secondary">About the project</Button>
+    </div>
+  </div>
+</section>
