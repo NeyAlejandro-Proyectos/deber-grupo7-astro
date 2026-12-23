@@ -1,8 +1,16 @@
 ---
+import Button from '@/components/ui/Button.astro';
 import Section from '@/components/ui/Section.astro';
+import { site } from '@/config/site';
 ---
 
-{/* PENDING (Alejandro): invite the visitor to use the system. Use the Button component. */}
-<Section id="get-started" title="Get started">
-  <p class="text-muted">Content pending.</p>
+<Section id="get-started" title="Explore UCE Trade">
+  <p class="max-w-prose text-lg text-muted">
+    Discover the marketplace project and explore the current product demonstration. Some planned
+    capabilities are still marked as coming soon.
+  </p>
+  <div class="mt-8 flex flex-wrap gap-4">
+    <Button href="#demo">Explore the demo</Button>
+    <Button href={site.projectRepoUrl} variant="secondary">View the project repository</Button>
+  </div>
 </Section>

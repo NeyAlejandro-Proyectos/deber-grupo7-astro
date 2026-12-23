@@ -1,8 +1,28 @@
 ---
 import Section from '@/components/ui/Section.astro';
+
+const members = [
+  'Cristofer Calero',
+  'Alejandro Flores',
+  'Juan Mancero',
+  'Karina Morales',
+  'Daniel Quiros',
+];
 ---
 
-{/* PENDING (Alejandro): the five members and their responsibilities. */}
-<Section id="team" title="Development team" alt>
-  <p class="text-muted">Content pending.</p>
+<Section
+  id="team"
+  title="Development team"
+  intro="UCE Trade is the final project developed by Group 7 in the Web Programming course at the Universidad Central del Ecuador."
+  alt
+>
+  <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    {
+      members.map((member) => (
+        <li class="rounded-lg border border-line bg-surface p-5">
+          <h3 class="text-lg font-bold text-brand">{member}</h3>
+        </li>
+      ))
+    }
+  </ul>
 </Section>
